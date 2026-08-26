@@ -1,0 +1,19 @@
+===BEGIN LAB1 SUBMISSION===
+student_id: 6705140003
+timestamp: 2026-08-26T14:55:30Z
+hostname: ubuntu
+---[user: getent passwd]---
+mira710:x:1002:1002::/home/mira710:/bin/bash
+---[group: getent group]---
+netadmins:x:1004:mira710
+---[user-in-group: id]---
+uid=1002(mira710) gid=1002(mira710) groups=1002(mira710),1004(netadmins)
+---[file stat: home file mode/owner]---
+/home/mira710/report_5910.txt mode=640 owner=mira710 group=netadmins
+---[sshd effective config]---
+port 2276
+permitrootlogin no
+passwordauthentication no
+---[integrity]---
+sshd_sha256: d4fb6fc93b50e8a237da5fa6b4df62ff94fce72cd03d87f01068808fb673055e
+===END LAB1 SUBMISSION===
