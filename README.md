@@ -11,7 +11,7 @@
 | --- | --- | --- |
 | Lab 1: Ubuntu Server Basics | GitHub (this repository) | [lab1_submission_6705140003.txt](lab1/lab1_submission_6705140003.txt) |
 | DHCP Server Setup | GitHub (this repository) | [dhcp_submission_6705140003.txt](dhcp/dhcp_submission_6705140003.txt) |
-| Lab 12: systemd Services | Google Form shared in the LINE group | [Lab12_systemd_6705140003.pdf](lab12/Lab12_systemd_6705140003.pdf) |
+| Lab 12: systemd Services | Google Form shared in the LINE group (this file has small updates to the answers and checklist) | [Lab12_systemd_6705140003.pdf](lab12/Lab12_systemd_6705140003.pdf) |
 | NFS handwritten assignment | In person, in class | Handed in on paper |
 
 ## Not Submitted Before
